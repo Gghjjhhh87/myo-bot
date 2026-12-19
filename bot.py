@@ -14,7 +14,7 @@ COMMANDS_QUEUE_FILE = os.path.join(BASE_DIR, "commands_queue.json")
 
 DEFAULT_TOKEN = "8283787648:AAEuv9bAYzN4fW_KCUYqpqZJ_yrBwHZ7Nvw"
 DEFAULT_ADMIN_ID = 7495054979
-DEFAULT_HOST = "https://hasan-bot-dkw8.onrender.com"
+DEFAULT_HOST = "https://myo-bot.onrender.com."
 
 file_data = {}
 if os.path.isfile(DATA_FILE):

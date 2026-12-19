@@ -36,7 +36,7 @@ const BOT_CONFIG = {
   HOST_URL: (
     process.env.HOST_URL ||
     fileData.host ||
-    "https://hasan-bot-dkw8.onrender.com"
+    "https://myo-bot.onrender.com"
   ).trim(),
 };
 
